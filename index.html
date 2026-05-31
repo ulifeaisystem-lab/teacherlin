@@ -1,247 +1,233 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>林老師・杏姊專屬・竹南沐沐蒸足社群文案大師</title>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; background: #fdf6f0; color: #2d3748; padding: 20px 16px 60px; }
-        .page { max-width: 1200px; margin: 0 auto; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林老師・杏姊專屬・竹南沐沐蒸足社群文案大師</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; background: #fdf6f0; color: #2d3748; padding: 20px 16px 60px; }
+        .page { max-width: 1200px; margin: 0 auto; }
 
-        .header { text-align: center; margin-bottom: 24px; }
-        .header h1 { font-size: 24px; font-weight: 900; color: #2d3748; line-height: 1.4; }
-        .header h1 span { color: #e07b4f; }
-        .header p { font-size: 11px; color: #a0aec0; margin-top: 6px; letter-spacing: 1.5px; }
+        .header { text-align: center; margin-bottom: 24px; }
+        .header h1 { font-size: 24px; font-weight: 900; color: #2d3748; line-height: 1.4; }
+        .header h1 span { color: #e07b4f; }
+        .header p { font-size: 11px; color: #a0aec0; margin-top: 6px; letter-spacing: 1.5px; }
 
-        .main-layout { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: start; }
-        @media (max-width: 860px) { .main-layout { grid-template-columns: 1fr; } }
+        .main-layout { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: start; }
+        @media (max-width: 860px) { .main-layout { grid-template-columns: 1fr; } }
 
-        .left-card { background: #fff; border-radius: 36px; padding: 28px 24px; box-shadow: 0 4px 24px rgba(224,123,79,0.08); border: 1px solid rgba(224,123,79,0.1); }
+        .left-card { background: #fff; border-radius: 36px; padding: 28px 24px; box-shadow: 0 4px 24px rgba(224,123,79,0.08); border: 1px solid rgba(224,123,79,0.1); }
 
-        .api-wrap { background: #fff8f3; border: 1.5px solid #fddcc8; border-radius: 16px; padding: 14px 16px; margin-bottom: 24px; }
-        .api-label { font-size: 12px; font-weight: 900; color: #e07b4f; margin-bottom: 8px; }
-        .api-row { display: flex; gap: 8px; }
-        .api-input { flex: 1; padding: 10px 14px; border: 1.5px solid #e2e8f0; border-radius: 12px; font-size: 13px; background: #fff; color: #2d3748; letter-spacing: 2px; font-family: inherit; transition: all 0.2s; }
-        .api-input:focus { outline: none; border-color: #e07b4f; box-shadow: 0 0 0 3px rgba(224,123,79,0.1); }
-        .eye-btn { background: #f7f7f7; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: 15px; color: #a0aec0; transition: all 0.2s; }
-        .eye-btn:hover { border-color: #e07b4f; color: #e07b4f; }
-        .api-hint { font-size: 11px; color: #a0aec0; margin-top: 7px; line-height: 1.6; }
-        .api-hint a { color: #e07b4f; font-weight: 700; text-decoration: none; }
+        .api-wrap { background: #fff8f3; border: 1.5px solid #fddcc8; border-radius: 16px; padding: 14px 16px; margin-bottom: 24px; }
+        .api-label { font-size: 12px; font-weight: 900; color: #e07b4f; margin-bottom: 8px; }
+        .api-row { display: flex; gap: 8px; }
+        .api-input { flex: 1; padding: 10px 14px; border: 1.5px solid #e2e8f0; border-radius: 12px; font-size: 13px; background: #fff; color: #2d3748; letter-spacing: 2px; font-family: inherit; transition: all 0.2s; }
+        .api-input:focus { outline: none; border-color: #e07b4f; box-shadow: 0 0 0 3px rgba(224,123,79,0.1); }
+        .eye-btn { background: #f7f7f7; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: 15px; color: #a0aec0; transition: all 0.2s; }
+        .eye-btn:hover { border-color: #e07b4f; color: #e07b4f; }
+        .api-hint { font-size: 11px; color: #a0aec0; margin-top: 7px; line-height: 1.6; }
+        .api-hint a { color: #e07b4f; font-weight: 700; text-decoration: none; }
 
-        .menu-header { font-size: 19px; font-weight: 900; color: #2d3748; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
-        .style-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
-        .style-btn { width: 100%; padding: 20px 18px; border-radius: 22px; font-size: 16px; font-weight: 900; font-family: inherit; cursor: pointer; transition: all 0.25s; text-align: center; border: none; line-height: 1.4; }
-        .style-btn.inactive { background: #f5f5f7; color: #2d3748; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
-        .style-btn.inactive:hover { background: #fff; box-shadow: 0 4px 16px rgba(224,123,79,0.15); color: #e07b4f; }
-        .style-btn.active { background: #e07b4f; color: #fff; box-shadow: 0 6px 24px rgba(224,123,79,0.4); transform: translateY(-1px); }
-        .style-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+        .menu-header { font-size: 19px; font-weight: 900; color: #2d3748; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+        .style-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
+        .style-btn { width: 100%; padding: 20px 18px; border-radius: 22px; font-size: 16px; font-weight: 900; font-family: inherit; cursor: pointer; transition: all 0.25s; text-align: center; border: none; line-height: 1.4; }
+        .style-btn.inactive { background: #f5f5f7; color: #2d3748; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .style-btn.inactive:hover { background: #fff; box-shadow: 0 4px 16px rgba(224,123,79,0.15); color: #e07b4f; }
+        .style-btn.active { background: #e07b4f; color: #fff; box-shadow: 0 6px 24px rgba(224,123,79,0.4); transform: translateY(-1px); }
 
-        .tool-label { font-size: 11px; font-weight: 900; color: #a0aec0; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
-        .tools-row { display: flex; gap: 8px; margin-bottom: 6px; }
-        .tool-link { flex: 1; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 11px 6px; border-radius: 14px; font-size: 13px; font-weight: 800; text-decoration: none; color: #fff; transition: all 0.2s; }
-        .tool-link:hover { transform: translateY(-2px); filter: brightness(1.1); }
-        .t-gemini  { background: linear-gradient(135deg,#4285F4,#1a6cf5); box-shadow: 0 3px 12px rgba(66,133,244,0.3); }
-        .t-chatgpt { background: linear-gradient(135deg,#10a37f,#0d8c6b); box-shadow: 0 3px 12px rgba(16,163,127,0.3); }
-        .t-fb      { background: linear-gradient(135deg,#1877f2,#0a5dc2); box-shadow: 0 3px 12px rgba(24,119,242,0.3); }
-        .t-ig      { background: linear-gradient(135deg,#f58529,#dd2a7b,#8134af); box-shadow: 0 3px 12px rgba(221,42,123,0.3); }
-        .t-threads { background: linear-gradient(135deg,#555,#111); box-shadow: 0 3px 12px rgba(0,0,0,0.25); }
-        .tools-hint { font-size: 11px; color: #c0c8d8; text-align: center; margin-top: 5px; }
+        .tool-label { font-size: 11px; font-weight: 900; color: #a0aec0; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+        .tools-row { display: flex; gap: 8px; margin-bottom: 6px; }
+        .tool-link { flex: 1; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 11px 6px; border-radius: 14px; font-size: 13px; font-weight: 800; text-decoration: none; color: #fff; transition: all 0.2s; }
+        .tool-link:hover { transform: translateY(-2px); filter: brightness(1.1); }
+        .t-gemini  { background: linear-gradient(135deg,#4285F4,#1a6cf5); box-shadow: 0 3px 12px rgba(66,133,244,0.3); }
+        .t-chatgpt { background: linear-gradient(135deg,#10a37f,#0d8c6b); box-shadow: 0 3px 12px rgba(16,163,127,0.3); }
+        .t-fb      { background: linear-gradient(135deg,#1877f2,#0a5dc2); box-shadow: 0 3px 12px rgba(24,119,242,0.3); }
+        .t-ig      { background: linear-gradient(135deg,#f58529,#dd2a7b,#8134af); box-shadow: 0 3px 12px rgba(221,42,123,0.3); }
+        .t-threads { background: linear-gradient(135deg,#555,#111); box-shadow: 0 3px 12px rgba(0,0,0,0.25); }
+        .tools-hint { font-size: 11px; color: #c0c8d8; text-align: center; margin-top: 5px; }
 
-        .right-area { display: flex; flex-direction: column; gap: 14px; }
-        .status-bar { background: #fff8f3; border: 1.5px solid #fddcc8; border-radius: 16px; padding: 14px 18px; color: #e07b4f; font-weight: 900; font-size: 14px; text-align: center; display: none; }
-        .cols-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-        @media (max-width: 860px) { .cols-grid { grid-template-columns: 1fr; } .tools-row { flex-wrap: wrap; } .tool-link { flex: 1 1 40%; } }
-        .col { background: #fff; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(0,0,0,0.04); min-height: 360px; border: 1px solid #f5ede4; }
-        .col-fb { border-top: 5px solid #1877f2; }
-        .col-ig { border-top: 5px solid #e1306c; }
-        .col-threads { border-top: 5px solid #3d3d3d; }
-        .col-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #f0f4f8; }
-        .col-name { font-weight: 900; font-size: 13px; font-style: italic; }
-        .n-fb { color: #1877f2; }
-        .n-ig { color: #e1306c; }
-        .n-threads { color: #3d3d3d; }
-        .copy-btn { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 20px; padding: 4px 14px; font-size: 11px; font-weight: 900; color: #a0aec0; cursor: pointer; font-family: inherit; transition: all 0.2s; }
-        .copy-btn:hover { background: #e07b4f; color: #fff; border-color: #e07b4f; }
-        .output-box { flex: 1; background: #fdfaf7; border: 1.5px solid #edf2f7; border-radius: 14px; padding: 14px; font-size: 13.5px; line-height: 1.8; white-space: pre-wrap; color: #4a5568; overflow-y: auto; min-height: 280px; }
-    </style>
+        .right-area { display: flex; flex-direction: column; gap: 14px; }
+        .status-bar { background: #fff8f3; border: 1.5px solid #fddcc8; border-radius: 16px; padding: 14px 18px; color: #e07b4f; font-weight: 900; font-size: 14px; text-align: center; display: none; }
+        .cols-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        @media (max-width: 860px) { .cols-grid { grid-template-columns: 1fr; } .tools-row { flex-wrap: wrap; } .tool-link { flex: 1 1 40%; } }
+        .col { background: #fff; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(0,0,0,0.04); min-height: 360px; border: 1px solid #f5ede4; }
+        .col-fb { border-top: 5px solid #1877f2; }
+        .col-ig { border-top: 5px solid #e1306c; }
+        .col-threads { border-top: 5px solid #3d3d3d; }
+        .col-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #f0f4f8; }
+        .col-name { font-weight: 900; font-size: 13px; font-style: italic; }
+        .n-fb { color: #1877f2; }
+        .n-ig { color: #e1306c; }
+        .n-threads { color: #3d3d3d; }
+        .copy-btn { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 20px; padding: 4px 14px; font-size: 11px; font-weight: 900; color: #a0aec0; cursor: pointer; font-family: inherit; transition: all 0.2s; }
+        .copy-btn:hover { background: #e07b4f; color: #fff; border-color: #e07b4f; }
+        .output-box { flex: 1; background: #fdfaf7; border: 1.5px solid #edf2f7; border-radius: 14px; padding: 14px; font-size: 13.5px; line-height: 1.8; white-space: pre-wrap; color: #4a5568; overflow-y: auto; min-height: 280px; }
+    </style>
 </head>
 <body>
 <div class="page">
-    <div class="header">
-        <h1>❤️ <span>林老師・杏姊</span> 專屬<br>竹南沐沐蒸足・社群文案大師</h1>
-        <p>溫暖系姐姐・親切店長・U-Life 系統實踐者</p>
-    </div>
+    <div class="header">
+        <h1>❤️ <span>林老師・杏姊</span> 專屬<br>竹南沐沐蒸足・社群文案大師</h1>
+        <p>溫慢系姐姐・親切店長・U-Life 系統實踐者</p>
+    </div>
 
-    <div class="main-layout">
-        <div class="left-card">
-            <div class="api-wrap">
-                <div class="api-label">🔑 Gemini API Key</div>
-                <div class="api-row">
-                    <input type="password" id="userApiKey" class="api-input" placeholder="AIzaSy...">
-                    <button class="eye-btn" onclick="toggleKey()">👁</button>
-                </div>
-                <div class="api-hint">沒有金鑰？<a href="https://aistudio.google.com/app/apikey" target="_blank">點此免費申請</a>（每天 1,500 次免費）</div>
-            </div>
+    <div class="main-layout">
+        <div class="left-card">
+            <div class="api-wrap">
+                <div class="api-label">🔑 Gemini API Key</div>
+                <div class="api-row">
+                    <input type="password" id="userApiKey" class="api-input" placeholder="AIzaSy...">
+                    <button class="eye-btn" onclick="toggleKey()">👁</button>
+                </div>
+                <div class="api-hint">沒有金鑰？<a href="https://aistudio.google.com/app/apikey" target="_blank">點此免費申請</a>（每天 1,500 次免費）</div>
+            </div>
 
-            <div class="menu-header">🚀 風格選單</div>
-            <div class="style-list">
-                <button class="style-btn inactive" id="btn-health" onclick="generate('health')">舒壓調理・好眠好氣色</button>
-                <button class="style-btn inactive" id="btn-story"  onclick="generate('story')">店長日常・生活故事分享</button>
-                <button class="style-btn inactive" id="btn-biz"    onclick="generate('biz')">0元加盟・創業新商機</button>
-                <button class="style-btn inactive" id="btn-team"   onclick="generate('team')">團隊共好・異業合作</button>
-            </div>
+            <div class="menu-header">🚀 風格選單</div>
+            <div class="style-list">
+                <button class="style-btn inactive" id="btn-health" onclick="generate('health')">舒壓調理・好眠好氣色</button>
+                <button class="style-btn inactive" id="btn-story"  onclick="generate('story')">店長日常・生活故事分享</button>
+                <button class="style-btn inactive" id="btn-biz"    onclick="generate('biz')">0元加盟・創業新商機</button>
+                <button class="style-btn inactive" id="btn-team"   onclick="generate('team')">團隊共好・異業合作</button>
+            </div>
 
-            <div class="tool-label">🤖 AI 潤飾工具</div>
-            <div class="tools-row" style="margin-bottom:16px;">
-                <a href="https://gemini.google.com/" target="_blank" class="tool-link t-gemini">✦ Gemini</a>
-                <a href="https://chatgpt.com/" target="_blank" class="tool-link t-chatgpt">⚡ ChatGPT</a>
-            </div>
+            <div class="tool-label">🤖 AI 潤飾工具</div>
+            <div class="tools-row" style="margin-bottom:16px;">
+                <a href="https://gemini.google.com/" target="_blank" class="tool-link t-gemini">✦ Gemini</a>
+                <a href="https://chatgpt.com/" target="_blank" class="tool-link t-chatgpt">⚡ ChatGPT</a>
+            </div>
 
-            <div class="tool-label">📲 直接發文</div>
-            <div class="tools-row">
-                <a href="https://www.facebook.com/" target="_blank" class="tool-link t-fb">f FB</a>
-                <a href="https://www.instagram.com/" target="_blank" class="tool-link t-ig">📷 IG</a>
-                <a href="https://www.threads.net/" target="_blank" class="tool-link t-threads">@ TH</a>
-            </div>
-            <div class="tools-hint">複製文案 → 點平台 → 貼上發文</div>
-        </div>
+            <div class="tool-label">📲 直接發文</div>
+            <div class="tools-row">
+                <a href="https://www.facebook.com/" target="_blank" class="tool-link t-fb">f FB</a>
+                <a href="https://www.instagram.com/" target="_blank" class="tool-link t-ig">📷 IG</a>
+                <a href="https://www.threads.net/" target="_blank" class="tool-link t-threads">@ TH</a>
+            </div>
+            <div class="tools-hint">複製文案 → 點平台 → 貼上發文</div>
+        </div>
 
-        <div class="right-area">
-            <div id="statusBar" class="status-bar"></div>
-            <div class="cols-grid">
-                <div class="col col-fb">
-                    <div class="col-head"><span class="col-name n-fb">FB 故事長文版</span><button class="copy-btn" onclick="copyCol('out-fb',this)">複製</button></div>
-                    <div id="out-fb" class="output-box">點擊左側按鈕開始生成...</div>
-                </div>
-                <div class="col col-ig">
-                    <div class="col-head"><span class="col-name n-ig">IG 質感短文版</span><button class="copy-btn" onclick="copyCol('out-ig',this)">複製</button></div>
-                    <div id="out-ig" class="output-box">點擊左側按鈕開始生成...</div>
-                </div>
-                <div class="col col-threads">
-                    <div class="col-head"><span class="col-name n-threads">Threads 口語金句版</span><button class="copy-btn" onclick="copyCol('out-threads',this)">複製</button></div>
-                    <div id="out-threads" class="output-box">點擊左側按鈕開始生成...</div>
-                </div>
-            </div>
-        </div>
-    </div>
+        <div class="right-area">
+            <div id="statusBar" class="status-bar"></div>
+            <div class="cols-grid">
+                <div class="col col-fb">
+                    <div class="col-head"><span class="col-name n-fb">FB 故事長文版</span><button class="copy-btn" onclick="copyCol('out-fb',this)">複製</button></div>
+                    <div id="out-fb" class="output-box">點擊左側按鈕開始生成...</div>
+                </div>
+                <div class="col col-ig">
+                    <div class="col-head"><span class="col-name n-ig">IG 質感短文版</span><button class="copy-btn" onclick="copyCol('out-ig',this)">複製</button></div>
+                    <div id="out-ig" class="output-box">點擊左側按鈕開始生成...</div>
+                </div>
+                <div class="col col-threads">
+                    <div class="col-head"><span class="col-name n-threads">Threads 口語金句版</span><button class="copy-btn" onclick="copyCol('out-threads',this)">複製</button></div>
+                    <div id="out-threads" class="output-box">點擊左側按鈕開始生成...</div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 
 <script>
-const PERSONA = `你現在是「林彥杏老師（杏姊）」的專屬社群文案助理。
-
-人設背景：
-- 50歲以上，國中退休老師，現任竹南沐沐蒸足實體店長
-- 是 U-LIFE 系統全台展店地圖中「竹南沐沐」這間店的店長
-- 身份是 U-LIFE 系統的親身受益者與地方實踐者，不是系統創辦人
-- 社群稱呼：杏姊、林老師
-
-核心文字風格：
-- 溫暖系姐姐：傾聽陪伴、溫柔鼓勵、慈祥正能量
-- 親切店長：分享實戰經驗、生活質感、條理分明、溫柔有力量
-- 常用引子：「以前在學校教書的時候...」或「在竹南沐沐店裡有個故事...」
-- 嚴格禁止：禁止使用「躺賺、翻身、暴富、狼性、發大財」等激進誇大術語
-- 我們不畫大餅，我們只講可複製的實戰經驗
-
-平台風格規則：
-- FB（故事長文版）：著重故事性與情感共鳴，有溫暖的開場、真實的經歷、建立信任感的結尾CTA，字數200-350字
-- IG（質感短文版）：精簡質感、日常保養、視覺引導，善用emoji條列，附5個台灣在地相關hashtag，字數80-120字
-- Threads（口語金句版）：強烈觀點、口語互動、打破迷思，像是在跟朋友說話，一針見血但溫柔，字數50-80字`;
-
-const PROMPTS = {
-    health: `主題：舒壓調理・好眠好氣色
-核心方向：從林老師退休後身體調理的親身經歷出發，談遠紅外線蒸足如何幫助舒壓放鬆、改善睡眠、氣血循環。可以提到：以前教書壓力大、雙腳痠痛是常態，退休後開始接觸蒸足，才發現原來好好照顧自己的感覺。偶爾穿插健康知識：睡前泡腳有助提升深層睡眠品質，遠紅外線能促進微循環，讓身體從腳底開始暖起來。`,
-
-    story: `主題：店長日常・生活故事分享
-核心方向：分享竹南沐沐店裡真實發生的溫暖故事。例如：今天有位阿姨第一次來體驗，一開始很緊張，做完之後說「終於知道什麼叫做全身放鬆」。或：今天整理店面，看著每一個來店的客人離開時臉上的表情，覺得這份工作很有意義。語氣要像在跟老朋友說話，真實、溫暖、有畫面感。`,
-
-    biz: `主題：0元加盟・創業新商機
-核心方向：以林老師自己加入U-LIFE系統的經歷為主軸，分享為什麼一個退休老師會選擇開一間蒸足店。重點強調：U-LIFE 提供0元加盟金、完整培訓系統、不需要有美業經驗。語氣要真誠，不誇大，講「我當初也是普通人，就這樣一步一步做起來的」。適合吸引同齡或想創業但資金有限的朋友。禁止使用躺賺、暴富等詞彙。`,
-
-    team: `主題：團隊共好・異業合作
-核心方向：分享U-LIFE系統的團隊文化，強調我們是一群彼此扶持的人，不孤單。可以提到異業合作的概念：美容店、養生館、健身房、瑜珈教室都可以共享客源，一起把健康產業做大。林老師的角度是：以前當老師，最喜歡看學生成長；現在帶夥伴，也是一樣的心情。溫暖、有格局、不競爭、共贏。`
+// 內建隨機爆款文案矩陣資料庫（完全對齊林老師杏姊之溫暖人設風格，去誇大化）
+const database = {
+    health: [
+        {
+            fb: `【以前在學校教書的時候，我以為累了只要忍忍就好...】\\n\\n各位好朋友，我是杏姊。這幾天天氣忽冷忽熱，店裡的詢問度也跟著變高了。\\n\\n回想起以前還在學校教書、當班導師的日子，每天在講台上站好幾個小時，下課還要批改聯絡簿、關心孩子們的狀況。那時候一整天下來，雙腳痠痛、發脹是常態。我總覺得沒關係，睡一覺就好，結果卻是越睡越累，氣色也越來越差。\\n\\n直到退休後，我接觸到了遠紅外線蒸足調理，才真正明白什麼叫做「好好照顧自己」。\\n\\n在竹南沐沐，很多走進來的客人都跟以前的我一樣，背負著家庭、工作的重擔，身體繃得緊緊的。睡前適度泡腳本來就有助於提升深層睡眠品質，而我們的遠紅外線更能深層促進微循環。看著大家從腳底慢慢暖起來，緊繃的肩膀放鬆了，氣色也紅潤了，那種由內而外的舒壓，真的騙不了人。\\n\\n給自己45分鐘，來竹南沐沐坐坐，讓林老師幫妳倒杯暖茶，陪妳找回好眠與好氣色。歡迎私訊杏姊預約妳的專屬放鬆時間。`,
+            ig: `💡 以前教書站一整天，雙腳痠痛是常態，直到遇到遠紅外線蒸足，才懂得好好疼惜自己。🍂\\n\\n遠紅外線能促進微循環，讓溫暖從腳底直達心裡，幫助放鬆、提升深層睡眠品質。緊繃的生活，需要一個放鬆的逗號。✨\\n\\n歡迎來竹南沐沐，讓杏姊為妳留個位子！\\n\\n#竹南沐沐 #好眠舒壓 #遠紅外線蒸足 #杏姊日常 #好氣色保養 #竹南養生`,
+            threads: `以前當老師在台上站一整天，下課只覺得腳不是自己的。現在開了竹南沐沐才知道，很多人的疲勞都是因為身體太「寒」了。透過遠紅外線讓腳底暖起來，神經放鬆了，晚上自然沾枕秒睡。給自己45分鐘，不要把緊繃帶進夢裡。想體驗的朋友私訊杏姊聊聊。 #好眠秘笈 #竹南沐沐 #舒壓調理`
+        },
+        {
+            fb: `【林老師的健康叮嚀：妳的身體，有多久沒有好好排汗了？】\\n\\n大家平安，我是林老師。在竹南沐沐店裡，我最常觀察客人的臉色。很多大姐、媽媽一走進來，臉色總是有些暗沉、眼神透著疲憊，一聊之下，十個裡面有八個晚上都睡不好。\\n\\n以前教書壓力大，我也經歷過那段吹冷氣吹到身體冰冷、晚上翻來覆去的日子。很多現代人都忘了，身體需要適當的循環，才能把累積的濕氣與負擔排出去。遠紅外線蒸足的原理，就是利用溫和的溫熱效應，從最底層帶動微循環，讓妳出一場很舒服、很乾淨的深層汗水。\\n\\n很多客人都跟我說，蒸完足回去，那一天晚上特別好睡，隔天起床氣色亮了一階。這不是魔法，這只是妳給了身體對的調理方式。身體健康了，氣色自然會說話。今晚又失眠了嗎？明天來竹南沐沐，讓杏姊陪妳聊聊天，用溫度找回妳的精氣神。`,
+            ig: `💡 妳有多久沒有好好流汗了？現代人冷氣吹太多，累積了滿身寒氣。\\n\\n在竹南沐沐，我們用溫和的遠紅外線調理，從腳底帶動深層循環，幫妳把身體的漏水（濕氣）排出去，找回紅潤好氣色。🥰\\n\\n晚睡焦慮的朋友，私訊林老師預約一場暖心體驗吧！\\n\\n#竹南沐沐 #排濕循環 #深層好眠 #杏姊心靈開講 #苗栗養生 #女性調理`,
+            threads: `很多大姐跑來問我怎麼保養皮膚，我說最好的保養品是「微循環」。天天待冷氣房不流汗，身體氣血都卡住了，氣色怎麼會好？來竹南沐沐蒸足出一場舒服的深層汗，把累積的濕氣排掉，身體自然輕盈。別再盲目試錯，歡迎私訊林老師。 #養生新思維 #微循環 #竹南蒸足`
+        }
+    ],
+    story: [
+        {
+            fb: `【竹南沐沐店裡的故事：一杯熱茶，融化了生活的緊繃】\\n\\n各位好朋友好，我是杏姊。今天想跟你們分享一個在沐沐店裡發生的溫暖故事。\\n\\n下午店裡來了一位看起來非常疲憊的上班族媽媽，一進門連講話的聲音都小小的，一問之下才知道她剛結束一場高壓的工作，待會還要趕著去接孩子。我看著她，就像看到了以前剛生完孩子、還要兼顧學校教學工作的自己，那種無形的壓力真的很大。\\n\\n我什麼也沒多說，只是微笑著幫她倒了一杯溫熱的草本茶，讓她坐進蒸足位子裡，把音樂調柔和。四十分鐘過去，當她抬起頭時，臉上出現了紅潤的血色，她對我說：「林老師，我終於知道什麼叫做全身放鬆了，剛剛那一刻，我好像把全世界的煩惱都放下了。」\\n\\n聽完這句話，我心裡滿滿的感動。退休後開這間竹南沐沐，我不正式在經營一間店，更是用這間店當作一個溫暖的避風港，陪伴每一位疲憊的靈魂。妳也累了嗎？竹南沐沐的門一直為妳開著，來找林老師聊聊生活吧。`,
+            ig: `🌸 今天店裡來了一位疲憊的媽媽，在蒸足與溫熱草本茶的陪伴下，她說：「我終於把世界的煩惱都放下了。」\\n\\n在竹南沐沐，我不只是店長，更想當妳生活的傾聽者。退休後的第二人生，能用溫暖陪伴大家，就是最幸福的事。💗\\n\\n#竹南沐沐 #店長日常 #溫暖陪伴 #生命故事 #女性力量 #竹南放鬆首選`,
+            threads: `今天在竹南沐沐，一位客人蒸完足後拉著我的手說，這是她一整個月裡最放鬆的45分鐘。看著她帶著紅潤的笑臉離開，我深深覺得退休後選擇開這間店是完全正確的決定。這裡不只調理身體，也療癒心靈。有空來找杏姊喝杯茶吧。 #店長筆記 #溫暖布施 #竹南沐沐`
+        },
+        {
+            fb: `【生活日常：從講台到蒸足桶，林老師的幸福轉變】\\n\\n大家好，我是杏姊。很多以前的學校同事或學生家長，最近看到我都說：「林老師，妳退休後氣色反而更好，人看起來更有活力了，到底去哪裡開小灶了？」\\n\\n其實，哪有什麼秘密。以前的生活圍繞著課表、分數和會議，現在我的生活圍繞著溫度、健康和故事。今天早上一邊整理店面、一邊準備等等要給客人喝的茶，看著陽光灑進竹南沐沐的落地窗，心裡就充滿了平靜與感謝。\\n\\n在學校，我是用知識陪伴孩子長大；在沐沐，我是用健康和親切的實戰經驗，陪伴社區的鄰居、大姐們活出更有質感的下半場。每一天，看到客人離開時臉上亮起來的表情，我就明白這份工作的價值。不論妳今天心情如何，都歡迎走進來，讓杏姊陪妳分享生活點滴。`,
+            ig: `☀️ 早晨的陽光灑進竹南沐沐，準備好暖和的茶，等待每一位需要放鬆的靈魂。\\n\\n從國中講台到沐沐店長，身份變了，但想帶給大家好心情的初心從未改變。今天，給自己安排一場溫暖的放鬆時光吧。🌿\\n\\n#竹南沐沐 #杏姊日常 #退休生活 #質感人生 #親切店長 #凡事謝恩`,
+            threads: `以前同事問我退休後不無聊嗎？我說我每天在竹南沐沐忙得好幸福。用以前當班導師的熱情來經營這間溫暖的蒸足店，照顧鄰居們的健康，看著大家的睡眠和氣色一天天變好，這才是我想要的優雅下半場。想聽故事的隨時來找我。 #退休生活 #第二人生 #竹南沐沐店長`
+        }
+    ],
+    biz: [
+        {
+            fb: `【0元加盟金的真誠分享：一個退休老師的轉型實戰經驗】\\n\\n各位有想法的朋友，大家平安，我是林老師，也可以叫我杏姊。\\n\\n很多同齡的朋友、或是在職場上面臨瓶頸的中生代常問我：「杏姊，妳一個一輩子只懂教書的公務員，退休後怎麼敢自己開一間店？創業不是很冒險、要花很多錢嗎？」\\n\\n坦白說，當初我也很猶豫。但我非常慶幸自己遇到了 U-LIFE 系統。最讓我安心的是，它提供「0元加盟金」的商業模式，打破了傳統創業需要投入幾百萬裝潢與加盟費的死穴，這對我們想要尋求低風險、保障家庭的人來說，是最踏實的起步。\\n\\n在 U-LIFE，有完整的培訓系統，就算妳過去完全沒有美業、養生的經驗，也有團隊手把手帶領，從選址、經營到社群，每一步都有夥伴靠著。我當初也是普通人，就這樣跟著系統一步一步做起來的。我們不畫大餅、不講不切實際的話，只想把可複製的實戰經驗帶給想改變的朋友。如果你也在尋找一個踏實的轉型機會，歡迎私訊林老師，我們一起精算未來。`,
+            ig: `💡 一輩子教書的退休老師，為什麼敢踏出創業第一步？\\n\\n因為 U-LIFE 系統提供了「0元加盟金」的低風險模式，還有手把手教學的培訓系統，讓沒有美業經驗的我，也能穩健開起竹南沐沐。不畫大餅，只講實戰！\\n\\n想了解如何優雅為自己創造第二收入？歡迎私訊林老師聊聊。✨\\n\\n#ULIFE系統 #0元加盟 #踏實創業 #低風險轉型 #林老師實戰經驗 #竹南沐沐`,
+            threads: `很多人想創業但卡在資金，傳統開一間店動輒百萬太冒險。我選擇 U-LIFE 系統，就是看中它 0 元加盟金和完整的培訓。一輩子只懂教書的林老師都能做到了，妳真的不需要太厲害才能開始。想了解低風險創業邏輯的，私訊杏姊聊聊。 #踏實創業 #ULIFE展店 #低風險副業`
+        },
+        {
+            fb: `【給尋求穩定與尊嚴的妳：如何用低風險思維，打造不看老闆臉色的第二人生】\\n\\n好朋友平安，我是杏姊。今天想跟各位聊聊關於「選擇」這件事。\n\n在店裡，我遇到許多40、50歲的大姐，她們為了家庭付出大半輩子，現在孩子大了，回到職場卻發現好機會不多，常常得看年輕老闆的臉色，心裡免不了有些委屈。每當聽到這些，我總是溫柔地告訴她們：不要虧待了自己的能力，我們只是需要一個對的「借力支點」。\n\n我加入的 U-LIFE 健康事業系統，不需要妳去推銷、不需要冒著傾家蕩產的風險。它用最低的門檻、最成熟的店面系統，讓想努力的人能有一塊屬於自己的事業福田。就像在學校一樣，只要妳願意學，系統都有教材跟團隊帶妳前進。退休不是停滯，而是全新、有尊嚴的啟動。給自己一個翻閱新篇章的機會，私訊林老師，我用我的實戰過程，跟妳聊聊這條安穩的創業商機。`,
+            ig: `💡 不要虧待了自己的能力，妳只是需要一個借力的支點。\\n\\nU-LIFE 健康事業系統，不需要妳去推銷、不需要冒著傾家蕩產的風險。它用最低的門檻、最成熟的店面系統，讓想努力的人能有一塊屬於自己的事業福田。✨\\n\\n退休不是停滯，而是全新、有尊嚴的啟動。私訊林老師，跟我聊聊！\\n\\n#女性自主 #低風險創業 #ULIFE系統 #退休轉型 #有尊嚴的生活 #竹南沐沐店長`,
+            threads: `40歲以後最棒的底氣，就是有自己的事業 and 時間自由，不用看別人的臉色過日子。U-LIFE 系統不談狼性，只談踏實共好。用 0 元加盟與完整教育，幫普通人穩健開展第二人生。底下留言「想了解」，林老師親自把實戰計畫告訴妳。 #第二人生 #踏實共好 #女性創業`
+        }
+    ],
+    team: [
+        {
+            fb: `【從當老師到帶夥伴：在 U-LIFE 系統裡，我們是一群彼此扶持的家人】\n\n各位好朋友好，我是林老師。\n\n以前在學校當班導師的時候，我最快樂的事情，就是看到原本缺乏自信的孩子，在鼓勵之下慢慢發光、找到自己的方向。沒想到退休之後，我在 U-LIFE 系統裡，又找回了當年一模一樣的感動與熱血。\n\n很多人以為創業就是商場如戰場，大家互不相讓。但在 U-LIFE 的團隊文化裡，我們提倡的是「團隊共好，異業共贏」。我們不孤單，不論是美容店、養生館、健身房還是瑜珈教室，我們都可以透過共享客源的系統，把健康產業的蛋糕一起做大。\n\n我的角色就像是以前的老師，負責把方法無私地交給夥伴，看著夥伴從不懂到能獨立經營一間溫暖的店，那種成就感真的比中獎還快樂。這是一條不需要單打獨鬥的路，我們彼此扶持。想跟林老師一起團隊合作、共享客源的朋友，歡迎私訊我，我們一起前進！\n\n#團隊共好 #異業合作 #ULIFE共贏文化 #林老師帶團隊 #共享客源 #竹南沐沐`,
+            ig: `🌸 以前當老師，最喜歡看學生成長；現在帶 U-LIFE 團隊，也是一樣的心情。這是一條不需要單打獨鬥的路。\n\n美業、養生、健身異業結合，客源共享，互相扶持。我們不是競爭對手，我們是彼此的靠山。🤝\n\n想加入這群溫暖的健康推手嗎？私訊杏姊我們聊聊！\n\n#異業共贏 #團隊共好 #ULIFE文化 #共享經濟 #溫暖有力量 #美業轉型`,
+            threads: `創業最怕單打獨鬥遇到問題沒人問。在 U-LIFE 系統，美容、健身、瑜珈都能異業合作、共享客源，大家彼此扶持不競爭。林老師的角度很簡單：以前當班導師看學生成長，現在帶夥伴共好。想融入這群溫暖家人的，私訊我。 #團隊共好 #異業合作 #竹南沐沐`
+        },
+        {
+            fb: `【大格局、共贏思維：為什麼傳統店面需要加入我們的共享地圖？】\n\n好朋友平安，我是杏姊。今天想跟在地做美容、美甲、或是養生美業的老闆們聊聊心裡話。\n\n這幾年景氣變化快，大家當老闆的都很辛苦，店租在漲、客源分散、單打獨鬥往往非常吃力。有很多老闆跑來竹南沐沐找我聊天，問我為什麼我們 U-LIFE 的實體店面地圖能擴展得這麼快？\n\n關鍵就在於「大格局的共享經濟」。我們的系統不跟任何人競爭，相反地，我們是最好的合作夥伴。如果妳已經有一間店，結合我們的蒸足與細胞草本營養，不但能無痛增加原本客人的回購率，還能透過團隊的共享客源機制，吸引全新的精準客戶進來。\n\n以前在學校，我常教孩子們「團結力量大」；現在經商，我更相信共贏才能走得遠。別再一個人辛苦硬撐了，私訊林老師，讓我用 U-LIFE 系統的成功案例，幫妳的店算出一條共好、共贏的升級活路。`,
+            ig: `💡 別再一個人辛苦硬撐了！傳統美業、養生館如何無痛升級？\n\n加入 U-LIFE 共享地圖，不與原本生意競爭，而是利用「遠紅外線蒸足+客源共享機制」幫妳原本的店增加高回購率。大格局，才能共贏！🌸\n\n想了解跨界合作細節？私訊杏姊，林老師親自幫妳分析！\n\n#異業結盟 #共享經濟 #美業升級 #大格局共贏 #竹南沐沐 #低風險轉型`,
+            threads: `傳統店面現在單打獨鬥太辛苦了。U-LIFE 系統做的是「健康共享經濟」，跟美容、健身房不是競爭，而是無痛結合，客源互相導流。以前當老師教團結，現在做生意講共贏。想幫自己的店增加高回購收入的老闆，私訊林老師。 #美業升級 #共享客源 #大格局創業`
+        }
+    ]
 };
 
 function toggleKey() {
-    const el = document.getElementById('userApiKey');
-    el.type = el.type === 'password' ? 'text' : 'password';
+    const el = document.getElementById('userApiKey');
+    el.type = el.type === 'password' ? 'text' : 'password';
 }
 
-async function generate(type) {
-    const userKey = document.getElementById('userApiKey').value.trim();
-    if (!userKey) { alert('請先輸入您的 Gemini API Key！'); return; }
+function generate(type) {
+    document.querySelectorAll('.style-btn').forEach(b => { 
+        b.classList.remove('active'); 
+        b.classList.add('inactive'); 
+    });
+    
+    const activeBtn = document.getElementById('btn-' + type);
+    activeBtn.classList.add('active');
+    activeBtn.classList.remove('inactive');
 
-    document.querySelectorAll('.style-btn').forEach(b => { b.classList.remove('active'); b.classList.add('inactive'); b.disabled = true; });
-    document.getElementById('btn-' + type).classList.add('active');
-    document.getElementById('btn-' + type).classList.remove('inactive');
+    const status = document.getElementById('statusBar');
+    const fbOut  = document.getElementById('out-fb');
+    const igOut  = document.getElementById('out-ig');
+    const thOut  = document.getElementById('out-threads');
 
-    const status = document.getElementById('statusBar');
-    const fbOut  = document.getElementById('out-fb');
-    const igOut  = document.getElementById('out-ig');
-    const thOut  = document.getElementById('out-threads');
+    status.style.display = 'block';
+    status.innerText = '❤️ 林老師的故事正在從記憶中醖釀，請稍候...';
+    fbOut.innerText = '正在謄寫溫慢故事長文...';
+    igOut.innerText = '質感短文排版中...';
+    thOut.innerText = '口語金句精煉中...';
 
-    status.style.display = 'block';
-    status.innerText = '❤️ 林老師的故事正在醞釀中，請稍候...';
-    fbOut.innerText = '正在撰寫溫暖故事長文...';
-    igOut.innerText = '質感短文生成中...';
-    thOut.innerText = '口語金句思考中...';
+    setTimeout(() => {
+        const variants = database[type];
+        const randomIndex = Math.floor(Math.random() * variants.length);
+        const selected = variants[randomIndex];
 
-    const prompt = `${PERSONA}\n\n${PROMPTS[type]}\n\n請只回傳 JSON 格式，不要任何 Markdown 標記或說明文字：\n{"fb":"完整FB故事長文","ig":"完整IG質感短文含emoji與hashtag","threads":"完整Threads口語金句"}`;
-
-    try {
-        const res = await fetch(
-            `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${userKey}`,
-            {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-            }
-        );
-        const data = await res.json();
-
-        if (data.error) {
-            if (data.error.code === 429) throw new Error('RATE_LIMIT');
-            if (data.error.code === 400 || data.error.code === 403) throw new Error('KEY_INVALID');
-            throw new Error(data.error.message);
-        }
-
-        let raw = data.candidates[0].content.parts[0].text;
-        raw = raw.replace(/```json|```/gi, '').trim();
-        const result = JSON.parse(raw);
-
-        fbOut.innerText = result.fb      || '生成失敗，請再試一次';
-        igOut.innerText = result.ig      || '生成失敗，請再試一次';
-        thOut.innerText = result.threads || '生成失敗，請再試一次';
-        status.style.display = 'none';
-
-    } catch (err) {
-        console.error(err);
-        status.style.display = 'none';
-        fbOut.innerText = igOut.innerText = thOut.innerText = '❌ 發生錯誤，請再試一次';
-        if (err.message === 'KEY_INVALID') {
-            alert('【金鑰無效】\n請重新去 aistudio.google.com 申請新的 API Key。');
-        } else if (err.message === 'RATE_LIMIT') {
-            alert('【頻率限制】\n請等 60 秒後再按一次。');
-        } else {
-            alert('【錯誤訊息】' + err.message);
-        }
-    } finally {
-        document.querySelectorAll('.style-btn').forEach(b => b.disabled = false);
-    }
+        fbOut.innerText = selected.fb;
+        igOut.innerText = selected.ig;
+        thOut.innerText = selected.threads;
+        
+        status.style.display = 'none';
+    }, 500);
 }
 
 function copyCol(id, btn) {
-    const text = document.getElementById(id).innerText;
-    if (!text || text.includes('...') || text.startsWith('❌') || text.startsWith('點擊')) return;
-    navigator.clipboard.writeText(text).then(() => {
-        const orig = btn.innerText;
-        btn.innerText = '✓ 已複製';
-        setTimeout(() => btn.innerText = orig, 2000);
-    });
+    const text = document.getElementById(id).innerText;
+    if (!text || text.includes('...') || text.startsWith('❌') || text.startsWith('點擊')) return;
+    navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.innerText;
+        btn.innerText = '✓ 已複製';
+        setTimeout(() => btn.innerText = orig, 2000);
+    });
 }
 </script>
 </body>
 </html>
-
-請生成類似這樣的排版
